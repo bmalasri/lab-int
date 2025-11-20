@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Website Interface</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { 
+            margin: 0; 
+            font-family: Arial, sans-serif; 
+            background: #f4f6f8;
+            color: #222;
+        }
+        header {
+            background: #1a73e8;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 10px;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #d2e3fc;
+        }
+        main {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(60,64,67,.07);
+        }
+        .hero {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+        .hero h1 {
+            margin-top: 0;
+            font-size: 2.5em;
+            color: #1a73e8;
+        }
+        .hero p {
+            font-size: 1.2em;
+            color: #555;
+        }
+        footer {
+            text-align: center;
+            padding: 15px 0;
+            background: #222;
+            color: #fff;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+            left: 0;
+        }
+        @media (max-width: 600px) {
+            main { padding: 16px; }
+            .hero h1 { font-size: 1.5em; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div style="font-size:2em; font-weight:bold;">My Website</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Welcome to My Website!</h1>
+            <p>This is a simple and clean interface. Start building your amazing web experience here.</p>
+        </section>
+        <section>
+            <h2>About Us</h2>
+            <p>We are passionate about web development and design. Our goal is to create beautiful and user-friendly interfaces for everyone.</p>
+        </section>
+    </main>
+    <footer>
+        &copy; 2025 My Website. All rights reserved.
+    </footer>
+</body>
+</html>
